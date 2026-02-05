@@ -1,0 +1,13 @@
+{
+  "name": "sort_packages",
+  "version": "1.0.0",
+  "description": "Sort packages function script with test coverage",
+  "main": "index.js",
+  "scripts": {
+    "test": "jest",
+    "test:coverage": "jest --coverage"
+  },
+  "devDependencies": {
+    "jest": "^29.0.0"
+  }
+}
